@@ -84,7 +84,7 @@ This package is also listed on [OnlyFlows](https://onlyflows.tech).
 ## Author
 
 **Kanam Ramu**, Junior ServiceNow Developer
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+[LinkedIn](https://www.linkedin.com/in/kanamramu)
 
 ## License
 
