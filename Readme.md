@@ -16,17 +16,7 @@ A ServiceNow Service Portal for a university, built so students see their reques
 - **Responsive sidebar navigation** with Home, Raise a Request, My Requests, Knowledge Base, Help & Support, My Profile and Log out.
 - **Accessibility:** darker text colours for contrast, visible keyboard focus and labelled form controls.
 
-## Screenshots
 
-| Home dashboard | My Requests |
-|---|---|
-| <img width="1366" height="605" alt="page 1" src="https://github.com/user-attachments/assets/96b2fab9-ca21-4d3b-902b-60b9985d07df" />
- | <img width="1366" height="609" alt="page 2" src="https://github.com/user-attachments/assets/c2848e41-638f-4ddd-9e9a-72d5d00ece64" />
- |
-
-| Service catalog | Student profile |
-|---|---|
-| ![Catalog](screenshots/catalog.png) | ![Profile](screenshots/profile.png) |
 
 ## What's included
 
