@@ -2,7 +2,8 @@
 
 A ServiceNow Service Portal for a university, built so students see their requests, deadlines and services in one place instead of a pile of forms.
 
-![Home dashboard](screenshots/home-dashboard.png)
+<img width="1366" height="605" alt="page 1" src="https://github.com/user-attachments/assets/ca29191b-95ba-4902-9d54-ec253f1dc490" />
+
 
 ## Features
 
@@ -19,7 +20,9 @@ A ServiceNow Service Portal for a university, built so students see their reques
 
 | Home dashboard | My Requests |
 |---|---|
-| ![Home](screenshots/home-dashboard.png) | ![My Requests](screenshots/my-requests.png) |
+| <img width="1366" height="605" alt="page 1" src="https://github.com/user-attachments/assets/96b2fab9-ca21-4d3b-902b-60b9985d07df" />
+ | <img width="1366" height="609" alt="page 2" src="https://github.com/user-attachments/assets/c2848e41-638f-4ddd-9e9a-72d5d00ece64" />
+ |
 
 | Service catalog | Student profile |
 |---|---|
